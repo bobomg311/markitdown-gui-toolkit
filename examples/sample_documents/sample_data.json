@@ -1,0 +1,99 @@
+{
+  "document_info": {
+    "title": "MarkItDown 测试数据",
+    "version": "1.0",
+    "created_at": "2024-01-01T00:00:00Z",
+    "author": "测试用户"
+  },
+  "supported_formats": [
+    {
+      "category": "文档",
+      "formats": [
+        {"name": "PDF", "extension": ".pdf", "supported": true},
+        {"name": "Word", "extension": ".docx", "supported": true},
+        {"name": "Word Legacy", "extension": ".doc", "supported": true}
+      ]
+    },
+    {
+      "category": "演示文稿",
+      "formats": [
+        {"name": "PowerPoint", "extension": ".pptx", "supported": true},
+        {"name": "PowerPoint Legacy", "extension": ".ppt", "supported": true}
+      ]
+    },
+    {
+      "category": "电子表格",
+      "formats": [
+        {"name": "Excel", "extension": ".xlsx", "supported": true},
+        {"name": "Excel Legacy", "extension": ".xls", "supported": true},
+        {"name": "CSV", "extension": ".csv", "supported": true}
+      ]
+    }
+  ],
+  "conversion_statistics": {
+    "total_conversions": 1250,
+    "successful_conversions": 1198,
+    "failed_conversions": 52,
+    "success_rate": 95.84,
+    "average_processing_time_seconds": 2.3
+  },
+  "configuration_options": {
+    "azure_document_intelligence": {
+      "enabled": false,
+      "endpoint": null,
+      "benefits": ["更高的 PDF 转换质量", "OCR 支持", "表格识别"]
+    },
+    "llm_integration": {
+      "enabled": false,
+      "model": "gpt-4o",
+      "use_cases": ["图像描述", "内容增强", "格式优化"]
+    },
+    "batch_processing": {
+      "max_workers": 4,
+      "recursive_scan": true,
+      "preserve_directory_structure": true
+    }
+  },
+  "sample_metadata": {
+    "file_sizes": {
+      "small": "< 1MB",
+      "medium": "1MB - 10MB", 
+      "large": "> 10MB"
+    },
+    "processing_times": {
+      "pdf_small": "0.5-2s",
+      "pdf_large": "5-30s",
+      "docx": "0.2-1s",
+      "pptx": "1-5s"
+    }
+  },
+  "quality_metrics": {
+    "text_extraction_accuracy": 98.5,
+    "format_preservation": 92.1,
+    "table_recognition": 89.7,
+    "image_handling": 85.3
+  },
+  "test_cases": [
+    {
+      "id": 1,
+      "description": "简单 PDF 文档转换",
+      "input_format": "pdf",
+      "expected_elements": ["标题", "段落", "列表"],
+      "status": "通过"
+    },
+    {
+      "id": 2,
+      "description": "复杂 Excel 表格转换",
+      "input_format": "xlsx",
+      "expected_elements": ["表格", "公式", "图表"],
+      "status": "部分通过"
+    },
+    {
+      "id": 3,
+      "description": "PowerPoint 演示文稿转换",
+      "input_format": "pptx",
+      "expected_elements": ["幻灯片标题", "内容", "图像"],
+      "status": "通过"
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "description": "MarkItDown 转换器配置文件",
+  
+  "general": {
+    "enable_plugins": false,
+    "overwrite": false,
+    "preserve_metadata": true
+  },
+  
+  "azure_document_intelligence": {
+    "use_azure_doc_intel": false,
+    "azure_doc_intel_endpoint": "",
+    "comment": "Azure Document Intelligence 可以提供更好的 PDF 转换质量"
+  },
+  
+  "llm_integration": {
+    "use_llm_for_images": false,
+    "llm_model": "gpt-4o",
+    "llm_prompt": "Describe this image in detail for document conversion purposes.",
+    "comment": "LLM 集成可以为图像生成描述文本"
+  },
+  
+  "batch_processing": {
+    "max_workers": 4,
+    "recursive": true,
+    "preserve_structure": true,
+    "generate_report": true
+  },
+  
+  "output_formatting": {
+    "add_metadata_header": true,
+    "include_source_info": true,
+    "include_conversion_timestamp": true
+  },
+  
+  "file_filters": {
+    "supported_extensions": [
+      ".pdf", ".docx", ".doc", ".pptx", ".ppt",
+      ".xlsx", ".xls", ".csv", ".html", ".htm",
+      ".txt", ".json", ".xml", ".zip", ".epub",
+      ".jpg", ".jpeg", ".png", ".gif", ".bmp",
+      ".wav", ".mp3"
+    ],
+    "exclude_patterns": [
+      "*.tmp",
+      "*.temp",
+      "*~",
+      ".DS_Store"
+    ]
+  },
+  
+  "logging": {
+    "level": "INFO",
+    "log_to_file": true,
+    "log_file": "converter.log"
+  }
+}

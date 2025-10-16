@@ -1,0 +1,9 @@
+# Microsoft MarkItDown 工具依赖
+markitdown[all]>=0.1.0
+
+# 可选：如果只需要特定格式支持，可以使用以下替代：
+# markitdown[pdf,docx,pptx,xlsx]>=0.1.0
+
+# 额外的实用工具
+colorama  # 彩色输出
+tqdm      # 进度条
